@@ -164,7 +164,7 @@ mark{background:#075B78;color:white;padding:0 2px}
     <h2 class="end-title">YOU'VE<br>REACHED<br>THE END<span style="color:#075B78">.</span></h2>
     <p class="end-copy">For now, anyway. The internet is a big place.</p>
     <div class="end-bottom">
-      <div class="kicker"><span id="endArticleCount"></span> &nbsp;·&nbsp; ONE SMALL EDITION<br>AUDIONUSA / KEEP LOOKING CLOSER</div>
+      <div class="kicker"><span id="endArticleCount"></span> &nbsp;·&nbsp; YANG LAIN MENYUSUL<br>AUDIONUSA / DUKUNG KARYAMU</div>
       <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="square-control">BACK TO TOP ↑</button>
     </div>
   </section>
@@ -275,7 +275,7 @@ function appendArticlePage(pageSize = ARTICLES_PER_PAGE) {
   }
 }
 
-function updateStatusText(){const el=document.getElementById('statusText');if(searchQuery)el.textContent=`SEARCH RESULTS / ${filteredArticles.length} MATCHES FOR “${searchQuery}”`;else if(showSavedOnly)el.textContent=`SAVED NOTES / ${filteredArticles.length} ARTICLES`;else el.textContent=`THE STREAM / ${filteredArticles.length.toString().padStart(2,'0')} PIECES`}
+function updateStatusText(){const el=document.getElementById('statusText');if(searchQuery)el.textContent=`SEARCH RESULTS / ${filteredArticles.length} MATCHES FOR “${searchQuery}”`;else if(showSavedOnly)el.textContent=`SAVED NOTES / ${filteredArticles.length} ARTICLES`;else el.textContent=`BACA SEMUA / ${filteredArticles.length.toString().padStart(2,'0')} PIECES`}
 function renderArticleCard(article, index) {
   const saved = savedIds.includes(article.id);
   const snippet = getSearchContextSnippet(article, searchQuery);
