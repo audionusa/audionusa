@@ -15,11 +15,17 @@
 </head>
 <body>
 <div class="topline"></div>
-<header class="header">  <img class="brand-mark" src="anLogoRound.png" width="720" height="720" alt="">
+<header class="header"><img class="brand-mark" src="anLogoRound.png" width="720" height="720" alt="">
       <div class="brand-word"><div class="font-black tracking-tight text-xl leading-none">AUDIONUSA</div><div class="kicker mt-1">DUKUNG KARYAMU</div></div>
     </a>
     <div class="flex-1 max-w-xl flex items-center gap-3">
-      <span class="font-mono text-xs text-sky-300">⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header>
+      <span class="font-mono text-xs text-sky-300">⌕</span>
+      <input id="searchInput" class="searchbox" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel">
+      <button id="clearSearchBtn" onclick="clearSearch()" class="font-mono text-[10px] text-sky-300 hidden">CLEAR ×</button>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="bookmarkFilterBtn" onclick="toggleSavedFilter()" class="square-control">Saved <span id="savedCount">0</span></button>
+      <button onclick="toggleTheme()" class="square-control" aria-label="Ganti tema"><span id="themeLabel">LIGHT ↗</span></button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header>
 <main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><h1>READ<br>WILD.</h1><p>GAS!! Dominasi Karya Lokal <em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span>SCROLL TO EXPLORE · HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="empty hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ↓</button></div></main>
 <div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
