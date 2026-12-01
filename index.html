@@ -1,4 +1,4 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id" class="dark">
 <head>
 <meta charset="UTF-8">
@@ -138,60 +138,8 @@ mark{background:#075B78;color:white;padding:0 2px}
     </div>
     <div class="hero-note">
       <div class="kicker mb-3">Satu Komunitas di Satu Sudut Wide Web</div>
-      <p>GAS!! Dominasi Karya Lokal <em>Di Negeri Sendiri</em></p>
-      <span class="scribble">stay creating, stay supporting ↗</span>
-    </div>
-    <div class="side-stamp">BUKAN RUANG BERITA — ARSIP TERBUKA</div>
-  </section>
-
-  <div class="feed-meta">
-    <div id="statusText">TUMPUK ABIS</div>
-    <div><span class="live-dot"></span>SCROLL TO EXPLORE &nbsp;·&nbsp; HIT A STORY TO READ</div>
-  </div>
-  <section id="masonryGrid" class="masonry-grid" aria-label="Daftar artikel"></section>
-  <div id="emptyState" class="empty-state hidden">
-    <div class="font-mono text-xs text-sky-300 mb-3">404 / NOTHING HERE</div>
-    <h2 class="font-editorial text-3xl mb-2">No signal. No story.</h2>
-    <p class="text-sm text-zinc-500 mb-5">Coba kata kunci lain atau kembali ke semua artikel.</p>
-    <button onclick="resetHome()" class="square-control">SHOW EVERYTHING ↗</button>
-  </div>
-  <div id="infiniteLoader" class="py-8 text-center" hidden>
-    <button type="button" onclick="appendArticlePage()" class="square-control">LOAD MORE ARTICLES ↓</button>
-  </div>
-  <section id="endSection" class="end-section" hidden>
-    <div class="end-line"></div>
-    <div id="endLabel" class="kicker mb-4">TAMAT | SELAMAT / 001</div>
-    <h2 class="end-title">YOU'VE<br>REACHED<br>THE END<span style="color:#075B78">.</span></h2>
-    <p class="end-copy">SEMENTARA SEGINI. JANGAN SEDIH.</p>
-    <div class="end-bottom">
-      <div class="kicker"><span id="endArticleCount"></span> &nbsp;·&nbsp; YANG LAIN MENYUSUL<br>AUDIONUSA / DUKUNG KARYAMU</div>
-      <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="square-control">BACK TO TOP ↑</button>
-    </div>
-  </section>
-</main>
-
-<div id="miniNowReading" class="mini-bar">
-  <img id="miniThumb" src="" alt="">
-  <div class="min-w-0 flex-1">
-    <div class="font-mono text-[9px] uppercase tracking-widest text-sky-300">PICK UP WHERE YOU LEFT</div>
-    <div id="miniTitle" class="text-xs truncate"></div>
-  </div>
-  <button onclick="reopenLastArticle()" class="square-control">OPEN ↗</button>
-  <button onclick="closeMiniBar()" class="text-zinc-400 px-2">×</button>
-</div>
-
-<div id="readerOverlay" class="reader" aria-modal="true" role="dialog">
-  <div class="reader-top">
-    <button onclick="closeReader()" class="font-mono text-[10px] uppercase tracking-widest text-zinc-300">← BACK TO THE FEED</button>
-    <div class="flex items-center gap-3">
-      <button id="prevSlideBtn" onclick="navigateSlide(-1)" class="square-control">←</button>
-      <span id="slideCounter" class="font-mono text-[10px] text-zinc-500">01 / 08</span>
-      <button id="nextSlideBtn" onclick="navigateSlide(1)" class="square-control">NEXT →</button>
-    </div>
-  </div>
-  <div id="readerTrack" class="reader-track"></div>
-</div>
-
+      <p>GAS!! Dominasi Karya Lokal <em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span>SCROLL TO EXPLORE · HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="empty hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ↓</button></div></main>
+<div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES = [
 {id:'ragadupa-perbaiki-jurus',category:'Rilis & Debut',readTime:'4 MIN READ',date:'01 DEC 2026',title:'Ragadupa Siap Rilis Single Terbaru “Perbaiki Jurus” : Refleksi hidup yang makin berat !',caption:'Musisi asal Padang, Ragadupa, kembali dengan karya terbarunya yang berjudul “Perbaiki Jurus” — sebuah lagu reflektif yang menyentil realitas sosial tentang perbandingan hidup yang tak pernah ada habisnya.',image:'ragadupa-perbaiki-jurus-1.jpg',midImage:'ragadupa-perbaiki-jurus-2.jpg',author:'Ragadupa',content:[
@@ -207,108 +155,35 @@ const BASE_ARTICLES = [
 {type:'p',text:'Apakah kamu masih sibuk melihat jalur orang lain — atau sudah siap memperbaiki jurusmu sendiri?'},
 {type:'p',text:'“Harapannya lagu ini bisa menemani orang-orang yang sedang berjuang, entah dalam pekerjaan, pendidikan, hubungan, atau kehidupan pribadi lainnya. Setiap orang punya ‘jurus’ masing-masing, dan itulah yang ingin saya rayakan lewat lagu ini,” tutup Ragadupa.'}
 ]},
-{id:'art-1',category:'Rilis & Debut',readTime:'4 MIN READ',date:'29 NOV 2026',title:'Brutalisme Tropis: Ketika Beton Ekspos Bertemu Vegetasi Hujan',caption:'Eksplorasi hunian modern Asia Tenggara yang memadukan dinding beton mentah dengan ventilasi silang alami.',image:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85',author:'Raka Mahendra',takeaways:['Beton ekspos memiliki massa termal tinggi yang menyerap panas siang hari dan melepaskannya perlahan saat malam.','Void vertikal dan kolam refleksi membantu menurunkan suhu mikro ruang.','Lumut dan tanaman rambat menjadi bagian dari fasad, bukan sekadar dekorasi.'],content:['Arsitektur tropis kontemporer tidak lagi harus bergantung pada kaca penuh yang memerangkap panas. Sejumlah arsitek kembali melirik kejujuran material beton ekspos yang dipadukan dengan kisi-kisi kayu dan ruang terbuka.','Kunci pendekatan ini adalah porositas. Dinding tidak dibangun masif menutup lahan, melainkan diberi celah agar udara lembap terus bergerak.','Dengan membiarkan hujan menyentuh taman dalam, penghuni mendapatkan akustik alami sekaligus hubungan yang lebih dekat dengan iklim sekitarnya.']},
-{id:'art-2',category:'Event & Gigs',readTime:'5 MIN READ',date:'28 NOV 2026',title:'Komputasi Tepi (Edge AI) & Matinya Ketergantungan Cloud',caption:'Chip neural generasi baru memungkinkan pemrosesan bahasa dan visual langsung di perangkat genggam.',image:'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85',author:'Nadia Kusuma',takeaways:['Latensi pemrosesan turun karena data tidak perlu bolak-balik ke pusat data.','Privasi meningkat ketika dokumen sensitif diproses secara lokal.','Model kecil dan NPU khusus membuat AI lokal semakin efisien.'],content:['Selama satu dekade, kecerdasan buatan identik dengan pusat data raksasa. Namun model yang lebih ringkas mulai berjalan langsung di laptop dan ponsel.','Bagi pekerja kreatif dan jurnalis, Edge AI berarti transkripsi wawancara, ringkasan dokumen, hingga penyuntingan dapat dilakukan tanpa koneksi internet.','Pergeseran ini mengubah cara perangkat lunak dijual: bukan hanya langganan berbasis server, tetapi juga kemampuan lokal yang lebih privat.']},
-{id:'art-3',category:'Fun Info',readTime:'3 MIN READ',date:'27 NOV 2026',title:'Filosofi Kamera Rangefinder di Era Fotografi Komputasional',caption:'Mengapa fotografer jalanan tetap memilih jendela bidik optik manual di tengah gempuran sensor ponsel.',image:'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85',author:'Dimas Pratama',takeaways:['Jendela bidik optik memperlihatkan area di luar bingkai foto.','Fokus manual membangun memori otot dan intuisi fotografer.','Keterbatasan fitur memaksa kita lebih peka terhadap cahaya dan bayangan.'],content:['Kamera ponsel modern mampu menghasilkan gambar tajam dalam gelap melalui penggabungan banyak eksposur. Namun kesempurnaan algoritmik kadang terasa steril.','Rangefinder menawarkan pengalaman taktil yang berbeda. Mata tidak melihat layar elektronik, melainkan realitas langsung dengan garis bingkai bercahaya.','Memperlambat proses pengambilan gambar justru bisa meningkatkan rasio foto yang memiliki kekuatan emosional.']},
-{id:'art-4',category:'Rispek',readTime:'6 MIN READ',date:'26 NOV 2026',title:'Kebangkitan Micro-SaaS: Bisnis Perangkat Lunak Satu Orang',caption:'Bagaimana pengembang independen membangun produk digital tanpa pendanaan modal ventura.',image:'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1000&q=85',author:'Surya Wijaya',takeaways:['Memecahkan satu masalah spesifik di ceruk pasar yang diabaikan pemain besar.','Infrastruktur serverless dan otomasi menekan biaya operasional.','Profitabilitas dapat lebih penting daripada pertumbuhan pengguna semu.'],content:['Era startup dengan ratusan karyawan mulai mendapat tandingan dari gerakan solo-founder. Dengan perkakas otomasi modern, satu orang sanggup merancang dan memelihara aplikasi global.','Alih-alih mengejar jutaan pengguna gratis, pelaku Micro-SaaS menargetkan pelanggan bisnis yang bersedia membayar untuk solusi yang benar-benar mereka butuhkan.','Kebebasan menentukan arah produk tanpa tekanan dewan direksi menjadi daya tarik utama model bisnis ramping ini.']},
-{id:'art-5',category:'Profile',readTime:'4 MIN READ',date:'25 NOV 2026',title:'Fermentasi Anaerobik pada Kopi Spesialti Nusantara',caption:'Proses pascapanen dalam tangki kedap udara yang melahirkan profil rasa buah tropis kompleks.',image:'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85',author:'Clara Tan',takeaways:['Fermentasi tertutup mengatur interaksi ragi dan bakteri selama proses pascapanen.','Suhu dan pH dipantau untuk mencegah cacat rasa over-fermented.','Profil rasa dapat bergerak dari buah tropis hingga cokelat pekat.'],content:['Petani kopi di Gayo, Bajawa, hingga Kintamani kini bereksperimen dengan proses pascapanen yang lebih presisi. Pengolahan tidak lagi sekadar cuci bersih atau jemur kering.','Dalam proses anaerobik, ceri kopi matang dimasukkan ke drum kedap oksigen. Lingkungan ini memicu ragi dan bakteri tertentu bekerja dengan cara yang berbeda.','Hasil seduhannya memberi pengalaman sensorik baru, meski tetap menuntut presisi tinggi saat penyangraian.']},
-{id:'art-6',category:'Makna',readTime:'5 MIN READ',date:'24 NOV 2026',title:'Jeda Kognitif: Mengapa Kebosanan Penting bagi Kreativitas',caption:'Menjauh sejenak dari stimulasi layar tanpa henti untuk memberi ruang bagi pikiran mengembara.',image:'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85',author:'Dr. Aris Setiawan',takeaways:['Mengisi setiap jeda dengan media sosial membuat kita jarang memberi ruang untuk berpikir.','Saat tidak fokus pada tugas eksternal, otak menghubungkan ide yang tampak terpisah.','Berjalan tanpa ponsel bisa menjadi latihan sederhana untuk mengembalikan perhatian.'],content:['Manusia modern hampir tidak pernah benar-benar bosan. Antrean, perjalanan, hingga jeda lima menit selalu diisi layar ponsel.','Waktu tanpa stimulasi eksternal bukan waktu yang terbuang. Pikiran punya kesempatan merapikan ingatan dan menyintesis solusi.','Waktu hening tanpa gawai bisa menjadi keterampilan bertahan hidup bagi para pemikir dan kreator.']},
+{id:'art-1',category:'Rilis & Debut',readTime:'4 MIN READ',date:'29 NOV 2026',title:'Brutalisme Tropis: Ketika Beton Ekspos Bertemu Vegetasi Hujan',caption:'Eksplorasi hunian modern Asia Tenggara yang memadukan dinding beton mentah dengan ventilasi silang alami.',image:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85',author:'Raka Mahendra',content:[{type:'p',text:'Arsitektur tropis kontemporer tidak lagi harus bergantung pada kaca penuh yang memerangkap panas. Sejumlah arsitek kembali melirik kejujuran material beton ekspos yang dipadukan dengan kisi-kisi kayu dan ruang terbuka.'},{type:'p',text:'Kunci pendekatan ini adalah porositas. Dinding tidak dibangun masif menutup lahan, melainkan diberi celah agar udara lembap terus bergerak.'},{type:'p',text:'Dengan membiarkan hujan menyentuh taman dalam, penghuni mendapatkan akustik alami sekaligus hubungan yang lebih dekat dengan iklim sekitarnya.'}]},
+{id:'art-2',category:'Event & Gigs',readTime:'5 MIN READ',date:'28 NOV 2026',title:'Komputasi Tepi (Edge AI) & Matinya Ketergantungan Cloud',caption:'Chip neural generasi baru memungkinkan pemrosesan bahasa dan visual langsung di perangkat genggam.',image:'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85',author:'Nadia Kusuma',content:[{type:'p',text:'Selama satu dekade, kecerdasan buatan identik dengan pusat data raksasa. Namun model yang lebih ringkas mulai berjalan langsung di laptop dan ponsel.'},{type:'p',text:'Bagi pekerja kreatif dan jurnalis, Edge AI berarti transkripsi wawancara, ringkasan dokumen, hingga penyuntingan dapat dilakukan tanpa koneksi internet.'},{type:'p',text:'Pergeseran ini mengubah cara perangkat lunak dijual: bukan hanya langganan berbasis server, tetapi juga kemampuan lokal yang lebih privat.'}]},
+{id:'art-3',category:'Fun Info',readTime:'3 MIN READ',date:'27 NOV 2026',title:'Filosofi Kamera Rangefinder di Era Fotografi Komputasional',caption:'Mengapa fotografer jalanan tetap memilih jendela bidik optik manual di tengah gempuran sensor ponsel.',image:'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85',author:'Dimas Pratama',content:[{type:'p',text:'Kamera ponsel modern mampu menghasilkan gambar tajam dalam gelap melalui penggabungan banyak eksposur. Namun kesempurnaan algoritmik kadang terasa steril.'},{type:'p',text:'Rangefinder menawarkan pengalaman taktil yang berbeda. Mata tidak melihat layar elektronik, melainkan realitas langsung dengan garis bingkai bercahaya.'},{type:'p',text:'Memperlambat proses pengambilan gambar justru bisa meningkatkan rasio foto yang memiliki kekuatan emosional.'}]},
+{id:'art-4',category:'Rispek',readTime:'6 MIN READ',date:'26 NOV 2026',title:'Kebangkitan Micro-SaaS: Bisnis Perangkat Lunak Satu Orang',caption:'Bagaimana pengembang independen membangun produk digital tanpa pendanaan modal ventura.',image:'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1000&q=85',author:'Surya Wijaya',content:[{type:'p',text:'Era startup dengan ratusan karyawan mulai mendapat tandingan dari gerakan solo-founder. Dengan perkakas otomasi modern, satu orang sanggup merancang dan memelihara aplikasi global.'},{type:'p',text:'Alih-alih mengejar jutaan pengguna gratis, pelaku Micro-SaaS menargetkan pelanggan bisnis yang bersedia membayar untuk solusi yang benar-benar mereka butuhkan.'},{type:'p',text:'Kebebasan menentukan arah produk tanpa tekanan dewan direksi menjadi daya tarik utama model bisnis ramping ini.'}]},
+{id:'art-5',category:'Profile',readTime:'4 MIN READ',date:'25 NOV 2026',title:'Fermentasi Anaerobik pada Kopi Spesialti Nusantara',caption:'Proses pascapanen dalam tangki kedap udara yang melahirkan profil rasa buah tropis kompleks.',image:'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85',author:'Clara Tan',content:[{type:'p',text:'Petani kopi di Gayo, Bajawa, hingga Kintamani kini bereksperimen dengan proses pascapanen yang lebih presisi. Pengolahan tidak lagi sekadar cuci bersih atau jemur kering.'},{type:'p',text:'Dalam proses anaerobik, ceri kopi matang dimasukkan ke drum kedap oksigen. Lingkungan ini memicu ragi dan bakteri tertentu bekerja dengan cara yang berbeda.'},{type:'p',text:'Hasil seduhannya memberi pengalaman sensorik baru, meski tetap menuntut presisi tinggi saat penyangraian.'}]},
+{id:'art-6',category:'Makna',readTime:'5 MIN READ',date:'24 NOV 2026',title:'Jeda Kognitif: Mengapa Kebosanan Penting bagi Kreativitas',caption:'Menjauh sejenak dari stimulasi layar tanpa henti untuk memberi ruang bagi pikiran mengembara.',image:'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85',author:'Dr. Aris Setiawan',content:[{type:'p',text:'Manusia modern hampir tidak pernah benar-benar bosan. Antrean, perjalanan, hingga jeda lima menit selalu diisi layar ponsel.'},{type:'p',text:'Waktu tanpa stimulasi eksternal bukan waktu yang terbuang. Pikiran punya kesempatan merapikan ingatan dan menyintesis solusi.'},{type:'p',text:'Waktu hening tanpa gawai bisa menjadi keterampilan bertahan hidup bagi para pemikir dan kreator.'}]}
 ];
-
-const ARTICLES_PER_PAGE = 6;
-const UPLOAD_MONTHS = 'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ');
-const allArticles = [...BASE_ARTICLES].sort((first, second) => uploadDateValue(second.date) - uploadDateValue(first.date));
-let filteredArticles = allArticles;
-let renderedArticleCount = 0;
-let activeCategory='Semua',searchQuery='',showSavedOnly=false;
-let savedIds=JSON.parse(localStorage.getItem('kajian_saved_ids')||'[]'),lastReadArticleId=localStorage.getItem('kajian_last_read')||null,currentSlideIndex=0;
-let readerArticles=[];
-
-const feedGrid = document.getElementById('masonryGrid');
-const feedLoader = document.getElementById('infiniteLoader');
-const feedEnd = document.getElementById('endSection');
-const feedObserver = typeof IntersectionObserver === 'function' ? new IntersectionObserver(entries => {
-  if (entries.some(entry => entry.isIntersecting)) appendArticlePage();
-}, {rootMargin:'0px 0px 160px 0px'}) : null;
-
-function uploadDateValue(date) {
-  const [day, month, year] = date.trim().toUpperCase().split(/\s+/);
-  const monthIndex = UPLOAD_MONTHS.indexOf(month);
-  return monthIndex === -1 ? -Infinity : Date.UTC(Number(year), monthIndex, Number(day));
-}
-
-document.addEventListener('DOMContentLoaded',()=>{
-  initTheme();renderCategoryChips();updateSavedBadge();applyFilters();restoreMiniBar();setupKeyboardShortcuts();
-});
-function initTheme(){const light=localStorage.getItem('kajian_theme')==='light';document.body.classList.toggle('light',light);document.documentElement.classList.toggle('dark',!light);document.getElementById('themeLabel').textContent=light?'DARK ↗':'LIGHT ↗'}
-function toggleTheme(){const light=!document.body.classList.contains('light');document.body.classList.toggle('light',light);document.documentElement.classList.toggle('dark',!light);localStorage.setItem('kajian_theme',light?'light':'dark');document.getElementById('themeLabel').textContent=light?'DARK ↗':'LIGHT ↗'}
-function renderCategoryChips(){const cats=['Semua',...new Set(BASE_ARTICLES.map(a=>a.category))];document.getElementById('categoryChips').innerHTML=cats.map(c=>`<button class="category-btn ${c===activeCategory&&!showSavedOnly?'active':''}" onclick="selectCategory('${escapeHtml(c)}')">${escapeHtml(c)}</button>`).join('')}
-function selectCategory(c){activeCategory=c;showSavedOnly=false;updateSavedButtonVisual();renderCategoryChips();applyFilters()}
-function toggleSavedFilter(){showSavedOnly=!showSavedOnly;updateSavedButtonVisual();renderCategoryChips();applyFilters()}
-function updateSavedButtonVisual(){document.getElementById('bookmarkFilterBtn').classList.toggle('active',showSavedOnly)}
-const searchInput=document.getElementById('searchInput');
-searchInput.addEventListener('input',e=>{searchQuery=e.target.value.trim();document.getElementById('clearSearchBtn').classList.toggle('hidden',!searchQuery);applyFilters()});
-function clearSearch(){searchInput.value='';searchQuery='';document.getElementById('clearSearchBtn').classList.add('hidden');applyFilters()}
-function resetHome(){activeCategory='Semua';showSavedOnly=false;clearSearch();updateSavedButtonVisual();renderCategoryChips();window.scrollTo({top:0,behavior:'smooth'})}
-function applyFilters(initialCount = ARTICLES_PER_PAGE) {
-  const query = searchQuery.toLowerCase();
-  filteredArticles = allArticles.filter(article =>
-    (!showSavedOnly || savedIds.includes(article.id)) &&
-    (showSavedOnly || activeCategory === 'Semua' || article.category === activeCategory) &&
-    (!query || [article.title, article.caption, article.category, article.author, ...article.takeaways, ...article.content].join(' ').toLowerCase().includes(query))
-  );
-  feedGrid.replaceChildren();
-  renderedArticleCount = 0;
-  document.getElementById('emptyState').classList.toggle('hidden', filteredArticles.length > 0);
-  appendArticlePage(initialCount);
-  updateStatusText();
-}
-
-function appendArticlePage(pageSize = ARTICLES_PER_PAGE) {
-  const start = renderedArticleCount;
-  const page = filteredArticles.slice(start, start + pageSize);
-  if (page.length) {
-    feedGrid.insertAdjacentHTML('beforeend', page.map((article, offset) => renderArticleCard(article, start + offset)).join(''));
-    renderedArticleCount += page.length;
-  }
-
-  const total = filteredArticles.length;
-  const hasMore = renderedArticleCount < total;
-  feedLoader.hidden = !hasMore;
-  feedEnd.hidden = hasMore || total === 0;
-  if (!feedEnd.hidden) {
-    document.getElementById('endLabel').textContent = searchQuery ? 'End of search results' : showSavedOnly ? 'End of saved articles' : activeCategory === 'Semua' ? 'End of available archive / 001' : `End of category / ${activeCategory}`;
-    document.getElementById('endArticleCount').textContent = `${String(total).padStart(2,'0')} ${total === 1 ? 'ARTICLE' : 'ARTICLES'}`;
-  }
-
-  if (feedObserver) {
-    feedObserver.unobserve(feedLoader);
-    feedObserver.takeRecords();
-    if (hasMore) feedObserver.observe(feedLoader);
-  }
-}
-
-function updateStatusText(){const el=document.getElementById('statusText');if(searchQuery)el.textContent=`SEARCH RESULTS / ${filteredArticles.length} MATCHES FOR “${searchQuery}”`;else if(showSavedOnly)el.textContent=`SAVED NOTES / ${filteredArticles.length} ARTICLES`;else el.textContent=`BACA SEMUA / ${filteredArticles.length.toString().padStart(2,'0')} PIECES`}
-function renderArticleCard(article, index) {
-  const saved = savedIds.includes(article.id);
-  const snippet = getSearchContextSnippet(article, searchQuery);
-  return `<article class="masonry-item" onclick="openReader(${index})"><div class="image-wrap"><img src="${article.image}" alt="${escapeHtml(article.title)}" loading="lazy"><span class="image-index">${String(index + 1).padStart(2,'0')} / ${escapeHtml(article.category)}</span><button class="save-card ${saved?'saved':''}" onclick="event.stopPropagation();toggleSaveArticle('${article.id}')" aria-label="Simpan artikel">${saved?'▣':'＋'}</button></div><div class="card-caption"><div class="card-meta"><span>${escapeHtml(article.readTime)}</span><span>—</span><span>${escapeHtml(article.author)}</span></div><h2 class="card-title">${highlightText(article.title,searchQuery)}</h2><p>${highlightText(article.caption,searchQuery)}</p>${snippet?`<p class="mt-2 text-xs text-sky-300">MATCH / “${highlightText(snippet,searchQuery)}”</p>`:''}<div class="card-foot"><span>${escapeHtml(article.date)}</span><b>OPEN STORY ↗</b></div></div></article>`;
-}
-function openReader(index){readerArticles=[...filteredArticles];currentSlideIndex=index;renderReader();const overlay=document.getElementById('readerOverlay');overlay.classList.add('open');document.body.style.overflow='hidden';const track=document.getElementById('readerTrack');track.scrollTo({left:index*track.clientWidth,behavior:'instant'});updateReaderControls(index);recordLastRead(readerArticles[index]);}
-function renderReader(){const track=document.getElementById('readerTrack');track.innerHTML=readerArticles.map((a,i)=>`<section class="reader-slide"><div class="reader-inner"><div class="reader-kicker"><span>${escapeHtml(a.category)} / FIELD NOTES</span><span>${String(i+1).padStart(2,'0')}—${String(readerArticles.length).padStart(2,'0')}</span></div><h1 class="reader-title">${escapeHtml(a.title)}</h1><p class="reader-caption">${escapeHtml(a.caption)}</p><div class="reader-meta"><span>${escapeHtml(a.author)}</span><span>•</span><span>${escapeHtml(a.date)}</span><span>•</span><span>${escapeHtml(a.readTime)}</span><button class="ml-auto text-sky-300" onclick="toggleSaveArticle('${a.id}',true)">${savedIds.includes(a.id)?'▣ SAVED':'＋ SAVE'}</button></div><img class="reader-hero" src="${a.image}" alt="${escapeHtml(a.title)}"><div class="takeaways"><h3>THE SHORT VERSION / KEY NOTES</h3><ul>${a.takeaways.map(t=>`<li>${escapeHtml(t)}</li>`).join('')}</ul></div><div class="article-body">${a.content.map(p=>`<p>${escapeHtml(p)}</p>`).join('')}</div>${i<readerArticles.length-1?`<div class="reader-next"><div><div class="kicker">NEXT UP / ${String(i+2).padStart(2,'0')}</div><div class="font-editorial text-xl mt-1">${escapeHtml(readerArticles[i+1].title)}</div></div><button class="square-control" onclick="navigateSlide(1)">KEEP GOING →</button></div>`:`<div class="reader-next"><div class="kicker">END OF THIS READING LIST</div><button class="square-control" onclick="closeReader()">BACK TO FEED ↑</button></div>`}</div></section>`).join('');let timer;track.onscroll=()=>{clearTimeout(timer);timer=setTimeout(()=>{const n=Math.round(track.scrollLeft/track.clientWidth);if(n!==currentSlideIndex&&readerArticles[n]){currentSlideIndex=n;updateReaderControls(n);recordLastRead(readerArticles[n])}},70)}}
-function navigateSlide(d){const n=Math.max(0,Math.min(readerArticles.length-1,currentSlideIndex+d));currentSlideIndex=n;document.getElementById('readerTrack').scrollTo({left:n*document.getElementById('readerTrack').clientWidth,behavior:'smooth'});updateReaderControls(n);recordLastRead(readerArticles[n])}
-function updateReaderControls(i){document.getElementById('slideCounter').textContent=`${String(i+1).padStart(2,'0')} / ${String(readerArticles.length).padStart(2,'0')}`;document.getElementById('prevSlideBtn').disabled=i===0;document.getElementById('nextSlideBtn').disabled=i===readerArticles.length-1}
-function closeReader(){document.getElementById('readerOverlay').classList.remove('open');document.body.style.overflow='';restoreMiniBar()}
-function setupKeyboardShortcuts(){document.addEventListener('keydown',e=>{if(!document.getElementById('readerOverlay').classList.contains('open'))return;if(e.key==='Escape')closeReader();if(e.key==='ArrowRight')navigateSlide(1);if(e.key==='ArrowLeft')navigateSlide(-1)})}
-function toggleSaveArticle(id,insideReader=false){savedIds=savedIds.includes(id)?savedIds.filter(x=>x!==id):[...savedIds,id];localStorage.setItem('kajian_saved_ids',JSON.stringify(savedIds));updateSavedBadge();if(insideReader){const currentId=readerArticles[currentSlideIndex]?.id;renderReader();if(currentId){const idx=readerArticles.findIndex(a=>a.id===currentId);if(idx>=0){currentSlideIndex=idx;document.getElementById('readerTrack').scrollTo({left:idx*document.getElementById('readerTrack').clientWidth,behavior:'instant'});updateReaderControls(idx)}}}applyFilters(Math.max(ARTICLES_PER_PAGE,renderedArticleCount))}
-function updateSavedBadge(){document.getElementById('savedCount').textContent=savedIds.length}
-function recordLastRead(a){if(!a)return;lastReadArticleId=a.id;localStorage.setItem('kajian_last_read',a.id);document.getElementById('miniThumb').src=a.image;document.getElementById('miniTitle').textContent=a.title}
-function restoreMiniBar(){if(!lastReadArticleId)return;const a=allArticles.find(x=>x.id===lastReadArticleId);if(a){document.getElementById('miniThumb').src=a.image;document.getElementById('miniTitle').textContent=a.title;document.getElementById('miniNowReading').classList.add('show')}}
-function reopenLastArticle(){const i=filteredArticles.findIndex(a=>a.id===lastReadArticleId);if(i>=0)openReader(i);else{resetHome();const n=filteredArticles.findIndex(a=>a.id===lastReadArticleId);if(n>=0)openReader(n)}}
-function closeMiniBar(){document.getElementById('miniNowReading').classList.remove('show')}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
-function highlightText(text,q){const safe=escapeHtml(text);if(!q)return safe;const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi');return safe.replace(re,m=>`<mark>${m}</mark>`)}
-function getSearchContextSnippet(a,q){if(!q)return null;const low=q.toLowerCase();if(a.title.toLowerCase().includes(low)||a.caption.toLowerCase().includes(low))return null;const s=[...a.takeaways,...a.content].join(' '),i=s.toLowerCase().indexOf(low);return i<0?null:s.slice(Math.max(0,i-38),Math.min(s.length,i+q.length+60))}
+const PAGE_SIZE=6, MONTHS='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ');
+const dateValue=date=>{const [day,month,year]=date.split(' ');return Date.UTC(Number(year),MONTHS.indexOf(month),Number(day))};
+const allArticles=[...BASE_ARTICLES].sort((a,b)=>dateValue(b.date)-dateValue(a.date));
+let filteredArticles=allArticles,renderedCount=0,activeCategory='Semua',query='',readerArticles=[],currentSlide=0;
+const grid=document.getElementById('masonryGrid'),loader=document.getElementById('infiniteLoader'),observer='IntersectionObserver'in window?new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting))appendArticlePage()},{rootMargin:'0px 0px 160px'}):null;
+const escapeHtml=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.addEventListener('DOMContentLoaded',()=>{renderCategoryChips();applyFilters();if(observer)observer.observe(loader)});
+function renderCategoryChips(){const categories=['Semua',...new Set(BASE_ARTICLES.map(a=>a.category))];document.getElementById('categoryChips').innerHTML=categories.map(c=>`<button class="category ${c===activeCategory?'active':''}" onclick="selectCategory('${escapeHtml(c)}')">${escapeHtml(c)}</button>`).join('')}
+function selectCategory(category){activeCategory=category;renderCategoryChips();applyFilters()}
+function resetHome(){activeCategory='Semua';document.getElementById('searchInput').value='';query='';renderCategoryChips();applyFilters();window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('searchInput').addEventListener('input',event=>{query=event.target.value.trim().toLowerCase();applyFilters()});
+function toggleTheme(){const light=document.body.classList.toggle('light');document.documentElement.classList.toggle('dark',!light);document.getElementById('themeButton').textContent=light?'DARK ↗':'LIGHT ↗';localStorage.setItem('kajian_theme',light?'light':'dark')}
+function applyFilters(){filteredArticles=allArticles.filter(a=>(activeCategory==='Semua'||a.category===activeCategory)&&(!query||[a.title,a.caption,a.author,a.category,...a.content.map(b=>b.text||'')].join(' ').toLowerCase().includes(query)));grid.replaceChildren();renderedCount=0;document.getElementById('emptyState').classList.toggle('hidden',filteredArticles.length>0);document.getElementById('statusText').textContent=query?`SEARCH RESULTS / ${filteredArticles.length} MATCHES`:`BACA SEMUA / ${String(filteredArticles.length).padStart(2,'0')} PIECES`;appendArticlePage()}
+function appendArticlePage(){const page=filteredArticles.slice(renderedCount,renderedCount+PAGE_SIZE);grid.insertAdjacentHTML('beforeend',page.map((a,i)=>`<article class="card" onclick="openReader(${renderedCount+i})"><img src="${escapeHtml(a.image)}" alt="${escapeHtml(a.title)}" loading="lazy"><div class="card-meta"><span>${escapeHtml(a.category)}</span><span>·</span><span>${escapeHtml(a.readTime)}</span></div><h2>${escapeHtml(a.title)}</h2><p>${escapeHtml(a.caption)}</p><div class="card-foot"><span>${escapeHtml(a.date)}</span><span>OPEN STORY ↗</span></div></article>`).join(''));renderedCount+=page.length;loader.hidden=renderedCount>=filteredArticles.length;if(observer){observer.unobserve(loader);observer.takeRecords();if(!loader.hidden)observer.observe(loader)}}
+function openReader(index){readerArticles=[...filteredArticles];currentSlide=index;renderReader();document.getElementById('readerOverlay').classList.add('open');document.body.style.overflow='hidden';document.getElementById('readerTrack').scrollTo({left:index*document.getElementById('readerTrack').clientWidth,behavior:'instant'});updateControls()}
+function renderArticleBody(article){let html='';article.content.forEach((block,index)=>{if(index===2&&article.midImage)html+=`<figure><img class="article-inline-image" src="${escapeHtml(article.midImage)}" alt="Ragadupa untuk single Perbaiki Jurus" loading="lazy"><figcaption class="inline-image-caption">Ragadupa — “Perbaiki Jurus”</figcaption></figure>`;if(block.type==='quote')html+=`<blockquote>${escapeHtml(block.text)}</blockquote>`;else html+=`<p>${escapeHtml(block.text)}</p>`});return html}
+function renderReader(){const track=document.getElementById('readerTrack');track.innerHTML=readerArticles.map((a,i)=>`<section class="reader-slide"><article class="reader-inner"><div class="kicker">${escapeHtml(a.category)} / ${escapeHtml(a.date)}</div><h1 class="reader-title">${escapeHtml(a.title)}</h1><p class="reader-caption">${escapeHtml(a.caption)}</p><div class="reader-meta"><span>${escapeHtml(a.author)}</span><span>•</span><span>${escapeHtml(a.readTime)}</span></div><img class="reader-hero" src="${escapeHtml(a.image)}" alt="${escapeHtml(a.title)}"><div class="article-body">${renderArticleBody(a)}</div><div class="reader-next"><span class="kicker">${i<readerArticles.length-1?'NEXT UP':'END OF THIS READING LIST'}</span>${i<readerArticles.length-1?`<button class="control" onclick="navigateSlide(1)">KEEP GOING →</button>`:`<button class="control" onclick="closeReader()">BACK TO FEED ↑</button>`}</div></article></section>`).join('');track.onscroll=()=>{const n=Math.round(track.scrollLeft/track.clientWidth);if(n!==currentSlide){currentSlide=n;updateControls()}}}
+function navigateSlide(direction){currentSlide=Math.max(0,Math.min(readerArticles.length-1,currentSlide+direction));document.getElementById('readerTrack').scrollTo({left:currentSlide*document.getElementById('readerTrack').clientWidth,behavior:'smooth'});updateControls()}
+function updateControls(){document.getElementById('slideCounter').textContent=`${String(currentSlide+1).padStart(2,'0')} / ${String(readerArticles.length).padStart(2,'0')}`;document.getElementById('prevSlideBtn').disabled=currentSlide===0;document.getElementById('nextSlideBtn').disabled=currentSlide===readerArticles.length-1}
+function closeReader(){document.getElementById('readerOverlay').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',event=>{if(!document.getElementById('readerOverlay').classList.contains('open'))return;if(event.key==='Escape')closeReader();if(event.key==='ArrowRight')navigateSlide(1);if(event.key==='ArrowLeft')navigateSlide(-1)});
+if(localStorage.getItem('kajian_theme')==='light'){document.body.classList.add('light');document.documentElement.classList.remove('dark');document.getElementById('themeButton').textContent='DARK ↗'}
 </script>
 </body>
 </html>
