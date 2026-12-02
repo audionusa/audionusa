@@ -40,7 +40,7 @@ const BASE_ARTICLES=[
 {id:'art-6',category:'Makna',readTime:'5 MIN READ',date:'24 NOV 2026',title:'Jeda Kognitif: Mengapa Kebosanan Penting bagi Kreativitas',caption:'Menjauh sejenak dari stimulasi layar tanpa henti untuk memberi ruang bagi pikiran mengembara.',image:'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85',author:'Dr. Aris Setiawan',content:[{type:'p',text:'Manusia modern hampir tidak pernah benar-benar bosan. Antrean, perjalanan, hingga jeda lima menit selalu diisi layar ponsel.'},{type:'p',text:'Waktu tanpa stimulasi eksternal bukan waktu yang terbuang. Pikiran punya kesempatan merapikan ingatan dan menyintesis solusi.'},{type:'p',text:'Waktu hening tanpa gawai bisa menjadi keterampilan bertahan hidup bagi para pemikir dan kreator.'}]}
 ];
 const PAGE_SIZE=6,MONTHS='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' '),dateValue=d=>{const [day,month,year]=d.split(' ');return Date.UTC(+year,MONTHS.indexOf(month),+day)};
-const allArticles=BASE_ARTICLES.sort((a,b)=>dateValue(b.date)-dateValue(a.date));let filteredArticles=allArticles,renderedCount=0,activeCategory='Semua',query='',readerArticles=[],currentSlide=0;
+const allArticles=BASE_ARTICLES.sort((a,b)=>dateValue(b.date)-dateValue(a.date));let filteredArticles=allArticles,renderedCount=0,activeCategory='Semua',query='',readerArticles=[],currentSlide=0;readerHistoryActive=false;
 const grid=document.getElementById('masonryGrid'),loader=document.getElementById('infiniteLoader'),endSection=document.getElementById('endSection');const observer='IntersectionObserver'in window?new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting))appendArticlePage()},{rootMargin:'0px 0px 160px'}):null;
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.addEventListener('DOMContentLoaded',()=>{renderCategoryChips();applyFilters();if(observer)observer.observe(loader)});
@@ -52,11 +52,45 @@ function toggleTheme(){const light=document.body.classList.toggle('light');docum
 function applyFilters(){filteredArticles=allArticles.filter(a=>(activeCategory==='Semua'||a.category===activeCategory)&&(!query||[a.title,a.caption,a.author,a.category,...a.content.map(x=>x.text||'')].join(' ').toLowerCase().includes(query)));grid.replaceChildren();renderedCount=0;document.getElementById('emptyState').classList.toggle('hidden',filteredArticles.length>0);document.getElementById('statusText').textContent=query?`SEARCH RESULTS / ${filteredArticles.length} MATCHES`:`BACA SEMUA / ${String(filteredArticles.length).padStart(2,'0')} PIECES`;appendArticlePage()}
 function appendArticlePage(){const page=filteredArticles.slice(renderedCount,renderedCount+PAGE_SIZE);grid.insertAdjacentHTML('beforeend',page.map((a,i)=>`<article class="card" onclick="openReader(${renderedCount+i})"><img class="card-image" src="${escapeHtml(a.image)}" alt="${escapeHtml(a.title)}" loading="lazy"><div class="card-meta"><span>${escapeHtml(a.category)}</span><span>·</span><span>${escapeHtml(a.readTime)}</span></div><h2>${escapeHtml(a.title)}</h2><p>${escapeHtml(a.caption)}</p><div class="card-foot"><span>${escapeHtml(a.date)}</span><span>OPEN STORY ↗</span></div></article>`).join(''));renderedCount+=page.length;const more=renderedCount<filteredArticles.length;loader.hidden=!more;endSection.hidden=more||filteredArticles.length===0;if(!endSection.hidden)document.getElementById('endArticleCount').textContent=`${String(filteredArticles.length).padStart(2,'0')} ARTIKEL`;if(observer){observer.unobserve(loader);observer.takeRecords();if(more)observer.observe(loader)}}
 function renderArticleBody(a){return a.content.map((b,i)=>{let html='';if(a.midImage&&i===3)html+=`<figure><img class="article-inline-image" src="${escapeHtml(a.midImage)}" alt="Ragadupa untuk single Perbaiki Jurus" loading="lazy"><figcaption class="inline-image-caption">Ragadupa — “Perbaiki Jurus”</figcaption></figure>`;html+=b.type==='quote'?`<blockquote>${escapeHtml(b.text)}</blockquote>`:`<p>${escapeHtml(b.text)}</p>`;return html}).join('')}
-function openReader(i){readerArticles=[...filteredArticles];currentSlide=i;renderReader();document.getElementById('readerOverlay').classList.add('open');document.body.style.overflow='hidden';const track=document.getElementById('readerTrack');track.scrollTo({left:i*track.clientWidth,behavior:'instant'});updateControls()}
+function openReader(i){
+  const overlay=document.getElementById('readerOverlay');
+
+  if(!overlay.classList.contains('open')){
+    history.pushState(
+      {...history.state,audionusaReader:true},
+      '',
+      location.href
+    );
+    readerHistoryActive=true;
+  }
+
+  readerArticles=[...filteredArticles];
+  currentSlide=i;
+  renderReader();
+  overlay.classList.add('open');
+  document.body.style.overflow='hidden';
+
+  const track=document.getElementById('readerTrack');
+  track.scrollTo({left:i*track.clientWidth,behavior:'instant'});
+  updateControls();
+}
 function renderReader(){const track=document.getElementById('readerTrack');track.innerHTML=readerArticles.map((a,i)=>`<section class="reader-slide"><article class="reader-inner"><div class="kicker">${escapeHtml(a.category)} / ${escapeHtml(a.date)}</div><h1 class="reader-title">${escapeHtml(a.title)}</h1><p class="reader-caption">${escapeHtml(a.caption)}</p><div class="reader-meta"><span>${escapeHtml(a.author)}</span><span>•</span><span>${escapeHtml(a.readTime)}</span></div><img class="reader-hero" src="${escapeHtml(a.image)}" alt="${escapeHtml(a.title)}"><div class="article-body">${renderArticleBody(a)}</div><div class="reader-next"><span class="kicker">${i<readerArticles.length-1?'NEXT UP':'END OF THIS READING LIST'}</span>${i<readerArticles.length-1?'<button class="control" onclick="navigateSlide(1)">KEEP GOING →</button>':'<button class="control" onclick="closeReader()">BACK TO FEED ↑</button>'}</div></article></section>`).join('');track.onscroll=()=>{const n=Math.round(track.scrollLeft/track.clientWidth);if(n!==currentSlide){currentSlide=n;updateControls()}}}
 function navigateSlide(d){currentSlide=Math.max(0,Math.min(readerArticles.length-1,currentSlide+d));document.getElementById('readerTrack').scrollTo({left:currentSlide*document.getElementById('readerTrack').clientWidth,behavior:'smooth'});updateControls()}
 function updateControls(){document.getElementById('slideCounter').textContent=`${String(currentSlide+1).padStart(2,'0')} / ${String(readerArticles.length).padStart(2,'0')}`;document.getElementById('prevSlideBtn').disabled=currentSlide===0;document.getElementById('nextSlideBtn').disabled=currentSlide===readerArticles.length-1}
-function closeReader(){document.getElementById('readerOverlay').classList.remove('open');document.body.style.overflow=''}
+function closeReader(){
+  if(readerHistoryActive){
+    history.back();
+  }else{
+    document.getElementById('readerOverlay').classList.remove('open');
+    document.body.style.overflow='';
+  }
+}window.addEventListener('popstate',()=>{
+  if(!readerHistoryActive)return;
+
+  readerHistoryActive=false;
+  document.getElementById('readerOverlay').classList.remove('open');
+  document.body.style.overflow='';
+});
 document.addEventListener('keydown',e=>{if(!document.getElementById('readerOverlay').classList.contains('open'))return;if(e.key==='Escape')closeReader();if(e.key==='ArrowRight')navigateSlide(1);if(e.key==='ArrowLeft')navigateSlide(-1)});
 if(localStorage.getItem('kajian_theme')==='light'){document.body.classList.add('light');document.documentElement.classList.remove('dark');document.getElementById('themeButton').textContent='DARK ↗'}
 </script>
