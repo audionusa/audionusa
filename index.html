@@ -8,6 +8,47 @@
   }</style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span>✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
+{id:'valkyrieparanoia-darkchamber',
+category:'Profile',
+readTime:'3 MIN READ',
+date:'04 DEC 2026',
+title:'Lebih dari Sekadar Visual: Mengupas Sisi Gelap dan Dramatis Valkyrie Paranoia',
+caption:'Valkyrie Paranoia adalah unit Metal Visual Kei asal Sukabumi yang mainin konsep teatrikal, emosi mentah, dan visual yang nge-gas. Mereka ngawinin musik keras, storytelling dramatis, sentuhan sinematik, plus aksi panggung ekspresif buat ngangkat isu pergulatan mental, kehilangan, identitas, konflik batin, sampai hancurnya emosi.',
+Image:'darkchamber-1.jpg',
+author:'Redaksi',
+Content:[
+{type:'p',text:'Valkyrie Paranoia adalah unit Metal Visual Kei asal Sukabumi yang mainin konsep teatrikal, emosi mentah, dan visual yang nge-gas. Mereka ngawinin musik keras, storytelling dramatis, sentuhan sinematik, plus aksi panggung ekspresif buat ngangkat isu pergulatan mental, kehilangan, identitas, konflik batin, sampai hancurnya emosi.
+Buat mereka, rilisan bukan cuma soal lagu. Semuanya—mulai dari visual, lirik, sampai performa—diracik biar nyatu jadi satu cerita utuh. Tiap single jadi potongan puzzle menuju perilisan EP dan makin nancepin nama mereka di panggung.
+Formasi Valkyrie Paranoia
+Ferrel Asibly Arya Baharina (Asphyxia Valk) — Vokal
+Sahrul (Ryuuta) — Gitar
+Sandi Ardiansyah (Exa) — Bass
+Philip Beldikson (Lynx) — Drum
+Proses Kreatif Single & Video Klip “Dark Chamber”
+“Dark Chamber” bakal masuk ke tracklist EP terbaru mereka dan tetep pakai lirik bahasa Inggris penuh kayak rilisan sebelumnya. Bedanya, kali ini lagu ini dikasih panggung khusus lewat video klip resmi.
+Secara konsep, nuansa teatrikal tetep dipertahanin. Lirik mereka sering pakai ironi soal konsep ketuhanan dan sosok penyelamat. Kalau di “Devoice” masih nyentuh tema saviour dan saint, di “Dark Chamber” arahnya jauh lebih nihilis.
+Metafora dark chamber sendiri ngarah ke titik buntu—kondisi pas ngerasa gak ada Tuhan, gak ada penyelamat, dan gak ada jalan keluar. Cerita ini berangkat dari pengalaman pribadi sang vokalis yang sempat hilang arah, narik diri dari sekitar, ngurung diri di kamar dalam waktu lama, sampai nyentuh titik terendah berupa percobaan bunuh diri.
+Dari sisi produksi, vibe kelamnya diperkuat lewat aransemen orkestra khas yang digarap bassist mereka, Sandi (Exa), selaku Master Engineer sekaligus CEO EXR Home Record. Hasilnya, musiknya gak cuma berat secara sound, tapi juga dalem secara rasa.'}, {type:'image',src:'darkchamber-2.jpg',alt:'Artwork-Dark Chamber'},
+{type:'p',text:'Konsep Musik “Dark Chamber”
+Bisa dibilang ini salah satu trek paling intense di EP mereka, baik dari sisi emosi maupun struktur lagu. Semuanya disusun buat ngebangun rasa tertekan, kosong, dan tegang yang naik terus sesuai alur liriknya.
+Di bagian vokal, ada twist yang beda. Vokalis Ferrel (Asphyxia) milih ninggalin vokal clean di lagu ini dan all-out pakai scream yang lebih berat, agresif, dan ekspresif—kayak luapan emosi yang udah gak bisa direm. Sementara vokal clean diserahin ke Sandi (Exa) buat ngasih kontras biar dinamika lagunya tetep hidup.
+Pilihan ini bukan sekadar urusan teknis, tapi bagian dari konsep cerita. Scream-nya sengaja dibikin liar, tertekan, dan lepas kendali biar kerasa kayak kondisi mental di dalam dark chamber itu sendiri. Identitas Metal Visual Kei yang teatrikal, orkestral, dan sinematik tetep dijaga dari awal sampai akhir.
+Referensi Musik
+Pas ngerjain “Dark Chamber”, banyak referensi Visual Kei era 2000-an yang ikut mewarnai, kayak JILUKA dan Nocturnal Bloodlust, plus sentuhan klasik dari Dir en grey dan L’Arc~en~Ciel.
+Buat urusan cerita dan sisi emosional, sang vokalis ngambil insight personal dari Alesana, khususnya album Confessions, yang ngasih nuansa storytelling lebih gelap dan intim.
+Tantangan Teknis Dibanding Single Sebelumnya
+Secara teknis dan jaga identity, “Dark Chamber” termasuk salah satu yang paling bikin mikir keras.
+Abis nyoba pendekatan yang lebih universal lewat “Devoice”, mereka ketemu dilema. Di satu sisi pengen bikin lagu yang lebih keras dan buas, tapi di sisi lain gamau kehilangan karakter teatrikal dan orkestral yang udah jadi ciri khas Valkyrie Paranoia.
+Tantangan utamanya ada di balance antara bobot sound dan identitas band. Kalau terlalu fokus ngejar kerasnya musik, resikonya warna asli mereka bisa ketutup. Lewat proses aransemen, eksplorasi vokal, dan produksi yang cukup panjang, keseimbangan itu akhirnya bisa dijaga.
+Player youtube di sini: https://www.youtube.com/watch?v=m8mxxckNQxE
+Rencana Setelah Rilis “Dark Chamber”
+Setelah “Dark Chamber” rilis (video klip udah tayang, sementara rilis di platform streaming masih ketunda), proyek EP tetep jalan terus.
+EP ini bakal diisi enam lagu, dan tiap lagu mewakili kisah personal tiap personel. “Dark Chamber” jadi salah satu bagian krusial di dalamnya. Sejak kelar rilis single kedua, “Catatonic Symphonic”, beberapa materi udah rampung—termasuk “Whitemoon” dan trek lainnya. Sekarang empat lagu udah beres take vokal, dan dua sisanya masih di tahap guide vocal.
+Band Metal Visual Kei asal Sukabumi, Valkyrie Paranoia, resmi ngelepas single keempat mereka yang bertajuk “Dark Chamber” pada 24 April 2026. Video klip resminya udah bisa langsung lo tonton di kanal YouTube mereka, sementara jadwal rilis di berbagai platform streaming digital bakal menyusul.'},
+],
+youtube:'m8mxxckNQxE'
+}
+];
 {id:'event-dec-2026-weekend',category:'Event & Gigs',readTime:'2 MIN READ',date:'03 DEC 2026',title:'Daripada Bikin Ulah, Mending Bikin Panggung! Deretan Event Musik 5–6 Desember 2026 Buat Lu Gas!',caption:'Enam agenda musik di Jabodetabek dan sekitarnya buat menyalurkan energi akhir pekan lewat panggung dan karya.',image:'event-dec-a-1.jpg',author:'redaksi',content:[
 {type:'p',text:'Anak muda—terutama anak SMA—harusnya lebih sibuk adu kreativitas dan karya, bukan adu kebrutalan. Mending energi yang meluap itu disalurkan buat bikin pensi, manggung, atau datang ke konser musik bareng tongkrongan. Lebih respect kalau dikenal sebagai anak band atau penikmat karya daripada bikin ulah yang cuma ninggalin duka. Jangan sampai energi lu kayak petasan: meledak doang, tapi nggak ngasilin karya.'},
 {type:'p',text:'Nah, kalau lu lagi nyari asupan hiburan dan lineup kece di akhir pekan 5–6 Desember 2026, ini dia daftar event dan konser yang bisa lu sikat:'},
