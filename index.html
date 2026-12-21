@@ -11,7 +11,47 @@
 </style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span> ✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
-  {
+{
+    id: 'the-scotia-rilis-api-cinta',
+    category: 'Pop',
+    date: '21 DEC 2026',
+    readTime: '3 MIN READ',
+    author: 'Redaksi',
+    title: 'The Scotia Rilis “Api Cinta”: Bukan Lagu Galau Biasa, Ini Tamparan Soal Godaan dan Iman',
+    caption: 'Single ketujuh The Scotia di bawah Musicblast.id yang mengemas tema godaan, iman, dan penyesalan ke dalam balutan pop emosional.',
+    image: 'the-scotia-api-cinta-1.jpg',
+    content: [
+      {
+        type: 'p',
+        text: 'Balik lagi ke skena musik Tanah Air, The Scotia resmi ngeluarin senjata ketujuh mereka pada 25 Februari 2025 lalu lewat single bertajuk “Api Cinta”. Dirilis di bawah bendera Musicblast.id, lagu pop berdurasi 3 menit 45 detik ini nggak mau ikut-ikutan arus lagu cinta yang menye-menye. Mereka justru milih jalan yang lebih gelap, tajam, dan bikin lo mikir dua kali.'
+      },
+      {
+        type: 'p',
+        text: '“Api Cinta” ngebahas sisi paling rapuh dari seorang cowok—atau manusia pada umumnya—pas iman lagi tipis-tipisnya dan godaan setan lagi kenceng-kencengnya. Liriknya nusuk banget, nyeritain gimana seseorang bisa mendadak hilang akal sehat, sampai tega ngorbanin orang yang paling dia sayang cuma gara-gara nafsu sesaat. Pesan seberat ini dikemas apik lewat aransemen pop yang solid dan emosional, jadi ketegangan sekaligus rasa nyeseknya tetap nyampe ke telinga lo.'
+      },
+      {
+        type: 'p',
+        text: 'Biar vibe kelamnya makin dapet, The Scotia nggak cuma lempar audio doang. Mereka juga udah ngerilis music video (MV) resmi yang syutingnya digarap di Studio Soundheardz, Rawamangun, Jakarta Timur. Visualnya sengaja diracik dramatis buat negesin pesan moral lagu ini: jaga keteguhan hati lo, dan jangan sampai nyesel karena nyia-nyiain orang yang beneran tulus.'
+      },
+    { type: 'image', src: 'the-scotia-api-cinta-2.jpg', alt: 'the-scotia-api-cinta-2' },
+    { type: 'spacer' },
+    {
+        type: 'p',
+        text: 'Udah bisa lo puter sekarang juga di Spotify, Apple Music, Amazon Music, sampai YouTube Music. Kalau mau liat langsung dramanya, langsung aja meluncur ke kanal YouTube resmi The Scotia.'
+      },
+      {
+        type: 'p',
+        text: 'Informasi tambahan, karya terbaru dari The Scotia berjudul “Api Cinta” yang menjadi single ketujuh mereka ini resmi mengudara pada 25 Februari 2025 di bawah naungan label Musicblast.id. Mengusung genre Pop dengan durasi padat 3 menit 45 detik, perilisan lagu ini turut dilengkapi dengan video musik yang proses syutingnya digarap langsung di Studio Soundheardz, Rawamangun, Jakarta Timur.'
+      },
+    { type: 'image', src: 'the-scotia-api-cinta-3.jpg', alt: 'the-scotia-api-cinta-3' },
+    { type: 'spacer' },
+      {
+        type: 'quote',
+        text: 'Dengerin “Api Cinta” itu rasanya kayak lo lagi jalan di trotoar malem-malem bawa martabak manis spesial buat pasangan di rumah, tapi di tengah jalan lo digoda tukang nasi goreng gerobak yang wanginya nggak ngotak. Lo kalap, makan nasi gorengnya di tempat sampai begah, terus martabaknya malah lo tinggal di atas jok motor. Pas nyampe rumah lo nyesel setengah mati, bukan karena kenyang, tapi karena sadar lo baru aja nuker sesuatu yang berharga sama godaan sesaat yang besok paginya cuma bikin mules.'
+      }
+    ]
+  },
+{
     id: 'son-of-sun-lahir-dari-padang-gurun',
     category: 'Profile',
     date: '21 DEC 2026',
