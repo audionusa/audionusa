@@ -11,6 +11,61 @@
 </style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span> ✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
+  {
+    id: 'son-of-sun-lahir-dari-padang-gurun',
+    category: 'Rock',
+    date: '21 DEC 2026',
+    readTime: '3 MIN READ',
+    author: 'AUDIONUSA',
+    title: 'Son Of Sun: Lahir dari Padang Gurun, Main Rock Tanpa Rem',
+    caption: 'Proyek solo rock asal Kuningan garapan Ridho Cikal Fadhlillah yang lahir dari lucid dream dan menolak main aman.',
+    image: 'son-of-sun-prof-1.jpg',
+    content: [
+      {
+        type: 'p',
+        text: 'Lahir di Kuningan, Jawa Barat, Son Of Sun bukan proyek band-bandan yang dibentuk cuma biar kelihatan keren di tongkrongan. Ini proyek solo rock garapan Ridho Cikal Fadhlillah—atau akrab disapa Cikal. Kalau lo nyari musik yang terlalu rapi dan aman, lo salah alamat. Son Of Sun bawa energi mentah, lirik yang jujur tanpa filter, dan aura pemberontakan yang relate banget sama kerasnya realitas.'
+      },
+      {
+        type: 'p',
+        text: 'Uniknya, proyek ini nggak lahir di studio ber-AC, tapi dari sebuah lucid dream. Cikal mimpi lagi jalan sendirian di tengah padang gurun, terus nemu plang bertuliskan "Son Of Sun". Buat dia, itu bukan kebetulan, tapi panggilan. Filosofinya simple tapi macho abis: hidup sebagai anak matahari berarti siap kena panas dan tekanan tanpa tempat berteduh. Kalau lo mau bersinar, ya lo harus siap kebakar.'
+      },
+      {
+        type: 'p',
+        text: 'Di sini, semua dikerjain sendiri sama Cikal—jadi vokalis, gitaris, sampai penulis lagu. Tanpa jalan pintas, tanpa pencitraan. Liriknya diperas dari keresahan asli, musiknya dirakit pakai insting, keringat, dan distorsi yang apa adanya. Berakar dari rock n\' roll tapi ogah diatur-atur pakem, Son Of Sun jadi media pelampiasan sekaligus pembuktian legacy yang dibangun pelan-pelan: satu lagu, satu luka, satu api.'
+      },
+    { type: 'image', src: 'son-of-sun-prof-2.jpg', alt: 'son-of-sun-prof-2' },
+    { type: 'spacer' },
+      {
+        type: 'h2',
+        text: 'Siapa di Balik Distorsi Ini?'
+      },
+      {
+        type: 'p',
+        text: 'Cikal sendiri udah akrab sama musik cadas sejak kecil. Tumbuh di keluarga pencinta rock bikin genre ini nempel banget di DNA-nya. Fakta uniknya, nama "Ridho" itu terinspirasi langsung dari gitaris Slank—jadi udah kebayang kan gimana darah musik ngalir di badannya?'
+      },
+      {
+        type: 'p',
+        text: 'Buat Cikal, rock itu bahasa paling jujur buat ngeluarin isi kepala. Sebelum jadi gitaris dan vokalis yang raw, dia mulai semuanya dari balik set drum, lalu merambah instrumen lain. Mental panggungnya udah ditempa sejak jaman sekolah lewat festival band antar pelajar. Pas SMA, dia mulai nemu jati diri sebagai penulis lagu, dan sampai sekarang masih terus ngasah skill sebagai mahasiswa jurusan seni musik sambil tetap jalan independen.'
+      },
+    { type: 'image', src: 'son-of-sun-prof-3.jpg', alt: 'son-of-sun-prof-3' },
+    { type: 'spacer' },
+    {
+        type: 'h2',
+        text: 'Jejak Diskografi Sejauh Ini'
+      },
+      {
+        type: 'ul',
+        items: [
+          'Sober (14 Februari 2026) — Di hari Valentine, bukannya ngasih lagu cinta manis, Son Of Sun malah debut lewat single pop rock yang ringan tapi ngena. "Sober" ngebahas fase kehilangan kendali, berantem sama isi kepala sendiri, sampai akhirnya dipaksa melek dari zona nyaman yang ternyata diam-diam ngerusak diri. Intinya: berani berdamai sama keadaan.',
+          'Too Wild To Tame (12 Juni 2026) — Masuk ke rilisan kedua, gaspolnya makin kerasa. "Too Wild To Tame" tampil lebih kasar, garang, dan kental dengan nuansa alternative rock. Riff gitarnya solid, vokalnya lugas tanpa basa-basi. Lagu ini adalah anthem buat lo yang tetep ngejar mimpi meski diraguin dan ditekan kanan-kiri. Sebuah deklarasi bold kalau dirinya terlalu liar dan ganas buat dijinakkan.'
+        ]
+      },
+      {
+        type: 'quote',
+        text: 'Singkatnya, ngedengerin Son Of Sun itu rasanya kayak lo lagi naik motor kopling di tengah gurun pasir pas jam 12 siang, nggak pake helm, cuma modal kacamata hitam retak, sambil neriakin nama mantan dari puncak bukit. Panas, berisik, penuh debu, tapi anehnya malah bikin lo merasa paling hidup sedunia.'
+      }
+    ]
+  },
 {
   id: 'the-vondallz-bandmu-jelek-lagumu-juga-jelek',
   category: 'Rilis & Debut',
