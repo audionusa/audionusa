@@ -11,6 +11,91 @@
 </style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span> ✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
+  {
+    id: 'veray-lubis-vokal-ballad-nendang',
+    category: 'Profile',
+    date: '22 DEC 2026',
+    readTime: '4 MIN READ',
+    author: 'Redaksi',
+    title: 'Veray Lubis: Vokal Ballad Nendang, Jiwa Introvert di Balik Mesin Kopi',
+    caption: 'Solois asal Bandar Lampung yang meracik pop ballad orkestra dari balik rutinitas guru vokal dan coffee shop.',
+    image: 'veray-lubis-1.jpg',
+    content: [
+      {
+        type: 'p',
+        text: 'Bandar Lampung — Pernah kepikiran nggak, gimana jadinya kalau ada orang yang di tongkrongan tuh lebih sering mode silent alias pendengar setia, eh tahu-tahu di belakang layar dia ngeracik lagu pop ballad pakai bumbu orkestra yang bisa bikin seisi kamar ikutan galau brutal? Nah, itu dia Veray Lubis. Solois asal Bandar Lampung ini tuh vibes-nya persis kayak aplikasi Notes di HP yang kelihatannya sepi, tapi isinya draft curhatan dan mahakarya semua.'
+      },
+      {
+        type: 'p',
+        text: 'Sehari-harinya, Veray nggak cuma sibuk ngejar pitch di studio. Di luar jam terbangnya sebagai musisi, dia adalah guru ekskul vokal di SMKN 3 Bandar Lampung sekaligus anak coffee shop. Bayangin aja combo-nya: pagi ngajarin anak SMK tarik urat biar pitch control aman, sorenya ngaduk kopi buat pelanggan. Kalau hidupnya diibaratkan playlist, dia tuh semacam shuffle absurd antara metronom latihan vokal sama suara steam wand mesin espresso—semuanya jalan bareng, tetap rapi, tetap kalem.'
+      },
+      {
+        type: 'h2',
+        text: 'Skill Autodidak Level Endgame'
+      },
+      {
+        type: 'p',
+        text: 'Dari kecil, Veray emang udah hidup di server yang penuh musik. Papa, Mama, sama abangnya semuanya hobi musik dan jago main alat musik. Mulai dari TK udah akrab sama panggung lomba nyanyi, tapi titik gilanya ada di mode autodidak.'
+      },
+      {
+        type: 'p',
+        text: 'Gitar, suling, keyboard, sampai drum—semuanya diulik sendiri tanpa kursus fancy. Ibarat karakter game, dia ini player yang ngumpulin semua gear instrumen bukan buat pamer inventory, tapi biar kalau ada cerita nyangkut di kepala, dia bisa langsung crafting lagunya sendiri dari nol sampai jadi. Awalnya cuma disimpan buat konsumsi pribadi, sampai akhirnya dia memberanikan diri lempar karyanya ke semua digital streaming platform.'
+      },
+      {
+        type: 'h2',
+        text: 'Racikan Pop Ballad + Orkestra dengan Watermark "VYL"'
+      },
+      {
+        type: 'p',
+        text: 'Soal musik, Veray main di jalur pop ballad modern dengan tambahan aransemen orkestra biar rasa sakit dan emosinya makin nembus. Logo namanya simpel tapi punya identitas: VYL (singkatan dari nama panjangnya) dengan latar belakang biru—pure karena dia emang sesuka itu sama warna biru.'
+      },
+      {
+        type: 'p',
+        text: 'Selera referensinya juga nggak main-main. Dari luar negeri ada trio vocal powerhouse Mariah Carey, Whitney Houston, dan Beyoncé. Dari lokal, dia ngikutin Raisa, Mahalini, Tiara Andini, Ziva Magnolya, sampai Lyodra dari era awal karier mereka—bukan cuma kagum sama teknik vokal dan aksi panggungnya, tapi juga personality mereka yang solid.'
+      },
+
+    { type: 'image', src: 'veray-lubis-2.jpg', alt: 'veray-lubis-2' },
+    { type: 'spacer' },
+    {
+        type: 'h2',
+        text: 'Proses Kreatif: Mode Spontan, Nggak Pakai Ribet'
+      },
+      {
+        type: 'p',
+        text: 'Veray ini tipe orang yang susah banget cerita gamblang ke orang lain. Jadi, musik itu semacam kabel aux pribadi buat nyalurin semua isi kepala yang nggak keluar lewat obrolan. Liriknya murni dari pengalaman pribadi atau curhatan orang terdekat yang numpang lewat di telinganya.'
+      },
+      {
+        type: 'p',
+        text: 'Caranya kerja pun nggak pakai jadwal ribet. Kalau lagi gabut terus ide lirik lewat di kepala, langsung catat di notes. Kalau tiba-tiba ada melodi nyantol, langsung rekam di voice note HP. Semua lagu dan musiknya dikerjain sendiri dengan satu prinsip: jujur dari hati. Perombakan gede-gedean juga jarang terjadi—biasanya improvement muncul last minute pas lagi di depan mikrofon waktu take vokal.'
+      },
+      {
+        type: 'h2',
+        text: '"Mengagumimu": Comeback Setelah Pause, Kagum dari Jauh'
+      },
+      {
+        type: 'p',
+        text: 'Dari semua lagu yang dirilis—yang hampir semuanya adalah diary perjalanan hidupnya—single terbaru bertajuk "Mengagumimu" (rilis 16 November, lengkap dengan MV di kanal YouTube Vera Yolanda Lubis) jadi highlight paling matang.'
+      },
+      {
+        type: 'p',
+        text: 'Lagu ini lahir setelah dia sempat menekan tombol break. Bukan quit game, cuma pause sebentar buat healing dan nyusun ulang fokus yang sempat berantakan. "Mengagumimu" sendiri nyeritain momen saat dia akhirnya nemuin dirinya lagi setelah lama merasa terkunci. Di tengah perjalanan itu, dia sempat kagum sama seseorang yang bikin dia pengen level up jadi versi terbaik dirinya. Plot twist-nya? Karena ada trauma masa lalu yang masih bikin ragu, rasa kagum itu cuma di-parkir rapi di zona aman—mending cari distraksi daripada nekat ngungkapin. Klasik, tapi relatable parah.'
+      },
+    { type: 'image', src: 'veray-lubis-3.jpg', alt: 'veray-lubis-3' },
+    { type: 'spacer' },
+      {
+        type: 'h2',
+        text: 'Konsisten Jalan Terus Meski Waktu Mepet'
+      },
+      {
+        type: 'p',
+        text: 'Tantangan terberat Veray sekarang ada di manajemen waktu. Karena tanggung jawab pekerjaan di luar musik masih jalan, kadang ada beberapa tawaran yang terpaksa di-skip dulu. Tapi soal prinsip, dia nggak goyah: tetap di jalur pop ballad, tetap tulus, karena dia percaya karya yang jujur nggak bakal pernah sia-sia—meskipun prosesnya makan waktu lama kayak nunggu antrean coffee shop pas jam istirahat.'
+      },
+      {
+        type: 'p',
+        text: 'Ke depan, Veray lagi nyiapin proyek remake dari salah satu lagu lamanya. Sambil nunggu rilisnya, langsung aja sikat dengerin "Mengagumimu" di seluruh DSP favorit dan tonton MV-nya di YouTube Vera Yolanda Lubis. Siapa tahu, lagu ini ternyata soundtrack yang selama ini kamu cari buat nemenin overthinking jam dua pagi.'
+      }
+    ]
+  },
 {
     id: 'the-scotia-rilis-api-cinta',
     category: 'Rilis & Debut',
