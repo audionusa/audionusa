@@ -11,7 +11,81 @@
 </style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span> ✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
-  {
+    {
+    id: 'main-main-di-kemang-ngopikiw-reallist',
+    category: 'News',
+    date: '12 DEC 2026',
+    readTime: '3 MIN READ',
+    author: 'AUDIONUSA',
+    title: 'Pindah Markas ke Ngopikiw, Reallist Management Resmi Gaspolin “Main-Main di Kemang”',
+    caption: 'Boyongan ke Ngopikiw Kemang, program pertunjukan musik besutan Reallist Management resmi berlanjut sebagai Main-Main di Kemang.',
+    image: 'main-main-di-kemang.jpg',
+    content: [
+      {
+        type: 'p',
+        text: 'Jakarta — Skena musik independen Jakarta Selatan resmi punya tongkrongan baru buat moshing tipis-tipis sambil nyeruput kopi. Program pertunjukan musik garapan Reallist Management resmi ganti nama jadi Main-Main di Kemang setelah boyongan ke rumah baru mereka di Ngopikiw Kemang (Jalan Kemang IV Nomor 7, Jaksel). Ibarat klub bola yang lagi rebuild stadion biar vibes-nya makin angker buat lawan, langkah ini diambil buat terus ngejaga ekosistem ruang apresiasi musisi independen biar nggak punah ditelan algoritma.'
+      },
+      {
+        type: 'p',
+        text: 'Peluncuran perdana sekaligus peresmian markas baru ini udah sukses digeber pada Sabtu, 12 Desember 2026 kemarin. Buat yang ngikutin lore-nya, ini adalah sekuel langsung dari Main-Main di Cipete yang sebelumnya resmi tutup buku di episode ke-42 di Casatopia Cafe pada Senin, 9 Februari 2026 lalu.'
+      },
+      {
+        type: 'p',
+        text: 'Masuk ke volume ke-43, edisi pembuka ini langsung dipanasin sama host duo Qenny Alyanno dan McIlham. Nggak tanggung-tanggung, line-up-nya langsung diisi empat unit bernuansa punk yang siap bikin gendang telinga melek: Mudgarden, The Waktu Senggang, El Popo, dan Man Sinner.'
+      },
+      {
+        type: 'p',
+        text: 'Pendiri Reallist Management sekaligus dalang di balik program ini, Eno Suratno Wongsodimedjo, bilang kalau comeback-nya Main-Main ini tujuannya masih sama persis kayak pas pertama kali dirintis di akhir 2024: jadi ruang temu dan etalase promosi buat musisi lintas genre.'
+      },
+      {
+        type: 'quote',
+        text: '"Syukur alhamdulillah, Ngopikiw yang jadi bagian dari Gassskiw memantau pergerakan kami sejak lama dan membuka ruang dialog saat Main-Main di Cipete harus berakhir. Setelah satu atau dua bulan melakukan penjajakan, akhirnya Ngopikiw berkenan menjadi rumah baru bagi program Main-Main di Kemang," ujar Eno.'
+      },
+      {
+        type: 'p',
+        text: 'Proses PDKT-nya yang cuma 1–2 bulan itu ibarat lo lagi nongkrong di warkop, eh ditawarin langsung jadi manajer cabang gara-gara bosnya udah lama ngeliat track record kerjaan lo yang rapi. Klop banget, karena Ngopikiw sendiri berada di bawah ekosistem komunitas kreatif Gassskiw, jadi visi mereka sama-sama connect: nyediain panggung reguler yang inklusif, baik buat band baru yang masih seger maupun musisi senior yang udah kenyang asam garam.'
+      },
+    { type: 'image', src: 'main-main-di-kemang2.jpg', alt: 'main-main-di-kemang2' },
+    { type: 'spacer' },
+    {
+        type: 'h2',
+        text: 'Rekam Jejak: Dari Nomaden Sampai Berlabuh di Kemang'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Kalau dilihat dari sejarahnya, program Main-Main ini hidupnya lebih sering pindah alamat dibanding anak kos yang hobi nunggak. Sejak akhir 2024, panggung intim ini udah nampung lebih dari seratus musisi dari berbagai kota di Indonesia, bahkan sampai beberapa band dari Malaysia.'
+      },
+      {
+        type: 'quote',
+        text: '"Main-Main beberapa kali mengubah nama seiring pemindahan lokasi penyelenggaraan. Mulai dari Main-Main di Menteng, Main-Main di Matraman, Main-Main di Rawamangun, Main-Main di Buaran, hingga Main-Main di Cipete yang menjadi titik terlama kami sebelum pada akhirnya berlabuh di Ngopikiw dengan nama Main-Main di Kemang," ucap Eno.'
+      },
+    { type: 'image', src: 'main-main-di-kemang3.jpg', alt: 'main-main-di-kemang3' },
+    { type: 'spacer' },
+    {
+        type: 'h2',
+        text: 'Catat Jadwalnya Biar Nggak FOMO'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Biar nggak cuma jadi hype sesaat kayak tren minuman viral di pinggir jalan, Eno udah nyusun jadwal rutin yang padat sampai awal tahun depan.'
+      },
+      {
+        type: 'p',
+        text: 'Selama bulan Desember 2026, Main-Main di Kemang bakal digeber setiap hari Sabtu. Nanti kelar libur Natal dan Tahun Baru, tepatnya di akhir Januari 2027, jadwalnya bakal geser jadi agenda rutin setiap Rabu malam tiap minggunya—pas banget buat obat penawar stres di tengah pekan pas kepala lagi ngebul gara-gara kerjaan atau tugas.'
+      },
+      {
+        type: 'p',
+        text: 'Buat lo yang mau mantau jadwal penampil selanjutnya, cari tahu cara ikut perform, atau ngajak kolaborasi, langsung aja kepoin akun media sosial @main.main.di dan @reallist.mgt.'
+      },
+      {
+        type: 'quote',
+        text: 'Singkatnya, dateng ke Main-Main di Kemang itu rasanya kayak lo niat cuma mau beli kopi susu buat ngilangin ngantuk, eh tahu-tahu malah kejebak di tengah kerumunan orang yang lagi teriak-teriak ikut sing-along lagu punk sambil pegang gelas es kopi—berisik, keringetan, pulang-pulang baju bau asap rokok, tapi besoknya lo pasti kangen pengen balik lagi.'
+      }
+    ]
+  },
+{
     id: 'veray-lubis-vokal-ballad-nendang',
     category: 'Profile',
     date: '22 DEC 2026',
