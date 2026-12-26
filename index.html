@@ -11,7 +11,69 @@
 </style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span> ✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
+      {
+    id: 'stripe-plus-undergrunge-cakung-2026',
+    category: 'Profile',
+    date: '25 DEC 2026',
+    readTime: '4 MIN READ',
+    author: 'AUDIONUSA',
+    title: 'STRIPE PLUS: Dari Nama Nyeleneh di Cakung, Kini Bangkit Lagi di 2026',
+    caption: 'Unit undergrunge keluarga asal Cakung yang terinspirasi Koes Plus dan Seattle Sound, resmi aktif lagi dengan formasi terbaru.',
+    image: 'stripe-plus.jpg',
+    content: [
+      {
+        type: 'p',
+        text: 'Jakarta Timur — Kalau lo kira sejarah band indie Indonesia isinya cuma cerita latihan rapi di studio ber-AC, kenalan dulu sama STRIPE PLUS. Berdiri sejak 2006 di kawasan Cakung, unit ini awalnya dihidupkan sama Danang (vokalis utama/gitar), Aji (vokal latar/bas), dan Jafar (vokal latar/drum), lalu ketambahan Radityo (vokal latar/drum). Kiblatnya kocak tapi solid: Koes Plus rasa keluarga sendiri yang disiram distorsi undergrunge.'
+      },
+      {
+        type: 'p',
+        text: 'Jauh sebelum punya nama resmi yang agak waras, lore awal mereka udah kayak random generator warnet. Dari Kecoa Busuk, Mencret Babi, sampai Elmyra—si cewek kartun Looney Tunes yang hobi meluk hewan sampai gepeng—sempat ikut manggung bareng cover Nirvana, Silverchair, dan geng Seattle Sound. Bedanya, fase awal itu lebih banyak mabok, duit habis buat kebutuhan dan bakti ke orang tua, sementara stok lagu depresi ngalir sendiri kayak keran bocor.'
+      },
+      {
+        type: 'p',
+        text: 'Plot twist-nya terjadi pas 2006: sang vokalis sempat mau pensiun total demi jadi warga kantoran normal. Demi ngilangin ganjalan di kepala, materi lama direkam—eh, malah dapat respons bagus dan disuruh lanjut sama operator. Niatnya mau kerja mapan, malah berbalik jadi resign demi ngeband. Urusan nama STRIPE PLUS pun lahir dari gabungan nama orang tua vokalis dan embah sang basis (Soempono dan Surati plus), diperkuat ponakan-ponakan yang ikut nyetel kaset grunge.'
+      },
+    { type: 'image', src: 'stripe-plus2.jpg', alt: 'stripe-plus2' },
+    { type: 'spacer' },
     {
+        type: 'h2',
+        text: 'Dari EP Nyeleneh ke Dua Album Penuh'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Masih di 2006, STRIPE PLUS ngelempar empat singel/EP—"Boring Forever", "Habis Gelap", "Hitam", dan "Murung Konyol Pucat Pasi"—yang disambut hangat skena undergrunge. Momentum itu berlanjut ke album "ALTERNATIF" (10 lagu), lalu disusul "NO PROBLEM" pada 2013 yang juga berisi 10 trek. Ibarat kulkas kosan, isinya mungkin nggak mewah, tapi awet dan bikin melek.'
+      },
+      {
+        type: 'h2',
+        text: 'Revolusi Formasi & Comeback 2026'
+      },
+      {
+        type: 'p',
+        text: 'Setelah sempat mati suri cukup lama—kayak HP jadul yang baru ketemu di laci—STRIPE PLUS resmi balik lagi di 2026. Mereka mulai merilis ulang katalog secara resmi di platform digital sekaligus mereformasi barisan dengan Danang (lead vokal/gitar), Jafar (drum), dan Tomik (backing vokal/bass).'
+      },
+    { type: 'image', src: 'stripe-plus3.jpg', alt: 'stripe-plus3' },
+    { type: 'spacer' },
+    {
+        type: 'h2',
+        text: 'Arsip Diskografi Singkat'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'ALTERNATIF (2006): Boring Forever, Habis Gelap Terbit Sesat udah sesat terperangkap, Hitam, Buruk Nurani, Mampus, Murung Konyol Pucat Pasi, Senyum Kecilku, Dengar Lagu Rinduku bukan lagu cintamu, Desi-ku, dan Legenda Martin.'
+      },
+      {
+        type: 'p',
+        text: 'NO PROBLEM (2013): Itu Pasti, Liar, Bunga Mimpi, Angin, Lelah, Nggak Tahan, Halusinasi, Binatang, Lagi Pusing, dan Imbang.'
+      },
+      {
+        type: 'quote',
+        text: 'Dengerin STRIPE PLUS itu rasanya kayak naik motor kopling tua jam dua siang tanpa spion—berisik, agak ngaco, tapi justru bikin lo sadar masih punya nyali.'
+      }
+    ]
+  },
+{
     id: 'main-main-di-kemang-ngopikiw-reallist',
     category: 'Rispek',
     date: '23 DEC 2026',
