@@ -11,7 +11,79 @@
 </style></head><body><div class="topline"></div><header class="header"><div class="site-shell px-4 sm:px-7 py-4 flex items-center justify-between gap-4"><a href="#" onclick="resetHome();return false" class="flex items-center gap-3 text-inherit no-underline"><img class="brand-mark" src="anLogoRound.png" alt=""><div class="brand-word"><b>AUDIONUSA</b><div class="kicker">Dukung Karyamu</div></div></a><div class="flex-1 max-w-xl flex gap-3 items-center"><span>⌕</span><input id="searchInput" class="search" placeholder="Cari ide, topik, kata kunci..." aria-label="Cari artikel"></div><button id="themeButton" class="control" onclick="toggleTheme()">LIGHT ↗</button></div><nav id="categoryChips" class="categories site-shell" aria-label="Kategori"></nav></header><main class="site-shell px-4 sm:px-7 pb-24"><section class="hero"><div class="kicker">Support Karya Lokal / Nusantara</div><p style="font-family:'Rubik Lines',cursive;max-width:none;white-space:nowrap">GAS!! | Dominasi Karya Lokal<br><em>Di Negeri Sendiri</em></p></section><div class="feed-meta"><span id="statusText">BACA SEMUA</span><span> ✣ SCROLL TO EXPLORE ✣ HIT A STORY TO READ</span></div><section id="masonryGrid" class="grid" aria-label="Daftar artikel"></section><div id="emptyState" class="hidden">Tidak ada artikel yang cocok dengan pencarianmu.</div><div id="infiniteLoader" class="loader" hidden><button class="control" onclick="appendArticlePage()">LOAD MORE ARTICLES ⤓</button></div></main><div id="readerOverlay" class="reader" role="dialog" aria-modal="true"><div class="reader-top"><button class="control" onclick="closeReader()">← BACK TO THE FEED</button><div class="flex items-center gap-3"><button id="prevSlideBtn" class="control" onclick="navigateSlide(-1)">←</button><span id="slideCounter" class="mono"></span><button id="nextSlideBtn" class="control" onclick="navigateSlide(1)">NEXT →</button></div></div><div id="readerTrack" class="reader-track"></div></div>
 <script>
 const BASE_ARTICLES=[
+  {
+    id: 'ruzan-vita-pasutri-blues-jogja',
+    category: 'Blues',
+    date: '27 DEC 2026',
+    readTime: '4 MIN READ',
+    author: 'AUDIONUSA',
+    title: 'Ruzan & Vita: Pasutri Blues Asal Jogja yang Bawa “Pesta Rock n Roll” ke Meja Makan',
+    caption: 'Duo pasutri asal Yogyakarta yang meracik Pop, Blues, dan Rock n Roll untuk merayakan 20 tahun perjalanan cinta sejak SMA.',
+    image: 'ruzan-vita-prof.jpg',
+    content: [
       {
+        type: 'p',
+        text: 'Yogyakarta — Bayangin lo lagi nongkrong di angkringan, terus ngelihat gitaris blues veteran yang biasanya mukanya sekeras batu granit tiba-tiba nyanyi lagu romantis bareng istrinya—yang tadinya nggak punya latar belakang musik sama sekali. Kedengarannya kayak crossover absurd antara server hardcore dan playlist kafe sore, kan? Nah, itulah Ruzan & Vita, duo suami-istri asal Yogyakarta yang nekat nge-gas di persimpangan Pop, Blues, dan Rock n Roll.'
+      },
+      {
+        type: 'p',
+        text: 'Di balik proyek ini ada Ruzan Fikra, gitaris blues kawakan jebolan Dream Band 2004 Jogja yang sempat AFK alias vakum selama 12 tahun, plus Devita (Vita) yang langsung debut di depan mic. Kalau diibaratkan upgrade PC, Ruzan itu rig lama yang overclock-nya sudah teruji, sementara Vita adalah module baru yang bikin output-nya jadi lebih hangat dan nggak bikin telinga pegal.'
+      },
+      {
+        type: 'h2',
+        text: '20 Tahun Cinta SMA Jadi “Pesta Rock n Roll”'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Album terbaru mereka, Pesta Rock n Roll “20th Anniversary of Love and Happiness”, bukan sekadar kumpulan riff buat pamer skill. Ini adalah selebrasi 20 tahun perjalanan asmara mereka sejak bangku SMA—kisah nyata yang dikemas jadi album blues yang romantis, riang, dan easy listening.'
+      },
+      {
+        type: 'quote',
+        text: '"Album ini merupakan perayaan dari 20 tahun hubungan asmara antara Ruzan & Vita semenjak SMA. Lagu-lagu di dalamnya merupakan kisah nyata dari perjalanan mereka."'
+      },
+      {
+        type: 'p',
+        text: 'Inspirasi racikannya juga nyeleneh tapi masuk akal: gabungan cerita personal, selera masing-masing, sampai drama musikal kayak Grease dan La La Land. Ibarat bikin nasi goreng pakai wok besi tua tapi bumbunya plating musikal Broadway—aneh di atas kertas, tapi pas masuk mulut malah nagih.'
+      },
+    { type: 'image', src: 'ruzan-vita-prof2.jpg', alt: 'ruzan-vita-prof2' },
+    { type: 'spacer' },
+      {
+        type: 'h2',
+        text: 'Dari Draft 2024 Sampai Dapur Produksi'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Semuanya mulai bergulir pas Ruzan nulis lagu blues lagi pada 2024. Vita pengen nyoba nyanyiin materi baru itu, dan karakter vokalnya justru memicu Ruzan bikin lagu blues duet yang lebih poppy dan manis. Di kursi produser ada Garry Mailangkay yang ngawal dari rekaman sampai mastering, diperkuat Roni Al Qusya\'i (additional keyboard) dan Dedhy Dwi Andono (additional drums).'
+      },
+      {
+        type: 'h2',
+        text: 'Kenapa Duo Ini Beda?'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Di skena lokal, mereka ngiklanin diri sebagai duo pasutri berkonsep blues pertama di Indonesia. Kontrasnya kerasa: aransemen blues dan aksi panggung Ruzan yang atraktif serta sudah terkonsep ketemu vokal Vita yang nge-pop. Rasanya kayak pakai jaket kulit biker tapi dalamnya kaus rom-com—tetap gagah, nggak kaku.'
+      },
+    { type: 'image', src: 'ruzan-vita-prof2.jpg', alt: 'ruzan-vita-prof2' },
+    { type: 'spacer' },
+      {
+        type: 'h2',
+        text: 'Target Kuping & Rencana Tur'
+      },
+    { type: 'spacer' },
+      {
+        type: 'p',
+        text: 'Album ini menyasar audiens mulai usia 18 tahun ke atas: buat yang muda bisa relate sama fase asmara, buat puritan blues dan rock n roll jadi pelepas dahaga di tengah stok yang makin langka, dan buat pendengar umum jadi angin segar. Pesannya simpel: berkarya jujur, jangan lock diri di satu genre, dan buktikan kalau blues bisa romantis tanpa harus gatekeeping.'
+      },
+      {
+        type: 'p',
+        text: 'Setelah rilis, Ruzan & Vita sudah siap turun ke jalan buat tur lintas kota di Indonesia sambil nyicil materi album berikutnya. Harapannya jelas: bikin blues nggak lagi terdengar seperti ujian teori, tapi jadi opsi seru buat generasi baru.'
+      }
+    ]
+  },
+{
     id: 'stripe-plus-undergrunge-cakung-2026',
     category: 'Profile',
     date: '25 DEC 2026',
